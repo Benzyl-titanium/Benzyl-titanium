@@ -41,8 +41,8 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          plugin_wakatime: yes
-          plugin_wakatime_user: Benzyl_titanium
-          plugin_wakatime_sections: time, languages, languages-graphs, editors, os
-          plugin_wakatime_days: 7
-          plugin_wakatime_limit: 9
+          # plugin_wakatime: yes
+          # plugin_wakatime_user: Benzyl_titanium
+          # plugin_wakatime_sections: time, languages, languages-graphs, editors, os
+          # plugin_wakatime_days: 7
+          # background: plugin_wakatime_limit: 9
